@@ -17,6 +17,7 @@
   --field-border: rgba(148, 183, 230, 0.45);
 }
 
+/* Intentional global box-sizing reset; this common pattern is safe to keep. */
 * {
   box-sizing: border-box;
 }

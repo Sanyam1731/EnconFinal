@@ -4040,12 +4040,14 @@ body .team-member {
 body .team-member.has-photo {
   height: 430px;
   min-height: 0;
+  order: 1;
 }
 
 body .team-member:not(.has-photo) {
   height: 220px;
   min-height: 220px;
   align-self: start;
+  order: 2;
 }
 
 body .team-member:not(.has-photo) .no-photo-body {
